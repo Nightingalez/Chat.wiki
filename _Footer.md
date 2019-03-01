@@ -1,0 +1,5 @@
+# Documentation regarding the server
+
+For the server file, the group has included two libraries, namely iostream and winsock.h. Iostream is a basic library for console in and console out type of commands while winsock is the standard adapted Windows sockets library. In the very beginning of the file the group has also aed a complier directive of pragma type which represents the linker to the actual .dll library file for the second version of the sockets library adapted for Windows.
+
+The server file consists of two functions: one of void type (made for server connection which has a while conditional loop, an if statement and a for counter loop with a nested if statement) and one of integer type (which ensures the optimal functionality of the server). The int main function makes use of the socket variables the most of the two function.
